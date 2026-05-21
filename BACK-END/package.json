@@ -1,0 +1,31 @@
+{
+  "name": "garnier-hr-assistant-backend",
+  "version": "1.0.0",
+  "description": "Corporative HR Chatbot RAG backend for Garnier backed by MySQL",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "garnier",
+    "hr",
+    "assistant",
+    "rag",
+    "mysql",
+    "express"
+  ],
+  "author": "Antigravity",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "multer": "^1.4.5-lts.1",
+    "mysql2": "^3.9.7",
+    "pdf-parse": "^1.1.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
